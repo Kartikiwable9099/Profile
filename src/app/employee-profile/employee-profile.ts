@@ -17,6 +17,7 @@ export class EmployeeProfileComponent {
     name: "Mohini Wable",
     role: "Frontend Developer",
     bio: "Building modern web experiences using Angular and TypeScript.",
+    education:"Btech IT",
     exp: "1.5+",
     projects: 5,
     rating: 98,
